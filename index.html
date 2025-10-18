@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>biblioteca</title>
+    <!-- Link para o arquivo CSS -->
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <!-- Container principal da aplicação -->
+      <div class="Container">
+        <!--Título principal-->
+        <h1> Biblioteca</h1>
+    
+       <!-- Área para exibir mensagens do sistema -->  
+        <div id="message" class="message hidden"></div>
+      
+        <!-- Seção do formulário para adicionar livros -->
+         <section>
+            <h2>Adicionar Novo Livro</h2>
+            <!-- Formulário com id para referência no JavaScript -->
+             <form id="bookForm">
+            <!-- Grupo do campo título -->
+             <div class="form-group">
+            <label for="title">Título do Livro:</label>
+            <input type="text" id="title" required>
+             </div>
+
+             <!--Grupo do campo autor-->
+             <div class="form-group">
+                <label for="author">Autor:</label>
+             </div>
+
+             <!--Grupo do campo ano-->
+             <div class="form-group"
+             ><label for="year">Ano de publicação:</label>
+             <input type="number" id="year" min="1000" max="2023" required>
+             </div>
+
+             <!--Botão para submeter o formulário-->
+             <button type="submit">Adicionar Livro</button>
+             </form>
+         </section>
+
+         <!--Seção que exibe a lista de livros-->
+         <section>
+            <h2>Biblioteca</h2>
+            <!--Lista onde os livros serão exibidos-->
+            <ul id="bookList" class="book-list">
+                <!--os livros serão inseridos aqui via JavaScript-->
+            </ul>
+         </section>
+      </div>
+
+    
+
+
+</body>
+</html>
